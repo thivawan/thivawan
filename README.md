@@ -8,24 +8,13 @@
 
 ## 🔧 Tech Stack
 - Frontend: HTML, CSS, JavaScript, Bootstrap
-- Backend: Node.js, Express, Java (JSP / Servlets)
+- Backend: Node.js, Express, Java (JSP / Servlets), Python 
 - Database: MySQL, PostgreSQL (Neon)
 - Tools: Git, GitHub, VS Code, Prisma
 
 ---
 
-## 📌 Key Projects
-### ✈️ CTRL Flights (Group Project – CI/CD)
-Full-stack flight booking web application  
-- User authentication (JWT, hashed passwords)
-- Flight search & booking flow
-- Admin dashboard & feedback system  
-📍 *Work done via organization repository*
 
-### 🧓 SilverCare (JAD Assignment)
-Elderly care services booking portal  
-- Login & registration
-- Service listing & booking
 - Admin management features
 
 ---
