@@ -14,14 +14,11 @@
 
 ---
 
-
-- Admin management features
-
----
-
 ## 📈 What I'm Learning
 - CI/CD & GitHub Flow
 - Secure authentication & session management
 - Better UI/UX practices
+- Front-end and Back-end
+- Internet of Things (IoT)
 
 📫 Thanks for visiting my GitHub!
